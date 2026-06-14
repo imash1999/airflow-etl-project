@@ -1,5 +1,20 @@
+# Логи Airflow
 logs/
-config/
+*.log
+
+# Python кеш
 __pycache__/
 *.pyc
+*.pyo
 .env
+
+# Данные (не пушим CSV с банковскими данными!)
+*.csv
+*.parquet
+
+# Docker volumes
+postgres-db-volume/
+
+# IDE
+.vscode/
+.idea/
